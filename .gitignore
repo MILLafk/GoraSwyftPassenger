@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Mac/Windows/Linux junk
+.DS_Store
+Thumbs.db
+
+# Keystore files
+*.jks
+*.keystore
+
+# APKs
+*.apk
+*.aab
+
+# Google services (choose strategy below)
+# google-services.json
