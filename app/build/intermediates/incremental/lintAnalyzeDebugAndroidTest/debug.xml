@@ -1,0 +1,36 @@
+<variant
+    name="debug"
+    package="com.gora.swyft.passenger"
+    minSdkVersion="24"
+    targetSdkVersion="34"
+    debuggable="true"
+    mergedManifest="build/intermediates/merged_manifest/debug/processDebugMainManifest/AndroidManifest.xml"
+    partialResultsDir="build/intermediates/android_test_lint_partial_results/debug/lintAnalyzeDebugAndroidTest/out"
+    desugaredMethodsFiles="/home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/327fc11720480f29244de730b2948a03/transformed/D8BackportedDesugaredMethods.txt">
+  <buildFeatures
+      viewBinding="true"
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+  </sourceProviders>
+  <testSourceProviders>
+    <sourceProvider
+        manifests="src/androidTest/AndroidManifest.xml"
+        javaDirectories="src/androidTest/java:src/androidTestDebug/java:src/androidTest/kotlin:src/androidTestDebug/kotlin"
+        resDirectories="src/androidTest/res:src/androidTestDebug/res"
+        assetsDirectories="src/androidTest/assets:src/androidTestDebug/assets"
+        androidTest="true"/>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <manifestPlaceholders>
+    <placeholder
+        name="MAPS_API_KEY"
+        value="AIzaSyBN91ZJB0IOQMVAyijsp6RVWGlStyr3aY8" />
+  </manifestPlaceholders>
+  <artifact
+      type="INSTRUMENTATION_TEST"
+      applicationId="com.gora.swyft.passenger.test"
+      generatedResourceFolders="build/generated/res/resValues/androidTest/debug"
+      desugaredMethodsFiles="/home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/327fc11720480f29244de730b2948a03/transformed/D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

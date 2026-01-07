@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365031503353",
+    "project_id": "goraswyft-a52f7",
+    "storage_bucket": "goraswyft-a52f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365031503353:android:c8bf704f7e7cf172cdf928",
+        "android_client_info": {
+          "package_name": "com.gora.swyft.passenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdjvgvvQKf-vsR9tbqAKqkA3ojEmNzqb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

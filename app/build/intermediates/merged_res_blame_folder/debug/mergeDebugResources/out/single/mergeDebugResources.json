@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/layout_activity_main.xml.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/layout_include_bottom_sheet.xml.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/layout/include_bottom_sheet.xml"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/layout_item_place_result.xml.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/layout/item_place_result.xml"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-debug-43:/layout_include_bottom_sheet.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-45:/layout/include_bottom_sheet.xml"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-debug-43:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/icebox-hpc/.gradle/daemon/9.0-milestone-1/com.gora.swyft.passenger.app-main-45:/drawable/ic_launcher_foreground.xml"
+    }
+]

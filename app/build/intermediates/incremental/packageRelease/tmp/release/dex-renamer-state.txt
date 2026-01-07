@@ -1,0 +1,4 @@
+#Wed Oct 22 15:02:56 PST 2025
+base.0=/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

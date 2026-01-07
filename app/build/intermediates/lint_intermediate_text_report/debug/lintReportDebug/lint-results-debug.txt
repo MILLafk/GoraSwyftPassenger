@@ -1,0 +1,193 @@
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:14: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdkVersion 34
+        ~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application runs on a version of Android that is more recent than
+   your targetSdkVersion specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdkVersion
+   is less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/activity_main.xml:32: Warning: Replace the <fragment> tag with FragmentContainerView. [FragmentTagUsage from androidx.fragment]
+    <fragment
+     ~~~~~~~~
+
+   Explanation for issues of type "FragmentTagUsage":
+   FragmentContainerView replaces the <fragment> tag as the preferred         
+          way of adding fragments via XML. Unlike the <fragment> tag,
+   FragmentContainerView                 uses a normal FragmentTransaction
+   under the hood to add the initial fragment,                 allowing
+   further FragmentTransaction operations on the FragmentContainerView        
+           and providing a consistent timing for lifecycle events.
+
+   https://developer.android.com/reference/androidx/fragment/app/FragmentContainerView.html
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.fragment
+   Feedback: https://issuetracker.google.com/issues/new?component=460964
+
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:53: Warning: A newer version of androidx.core:core-ktx than 1.13.1 is available: 1.17.0 [GradleDependency]
+    implementation("androidx.core:core-ktx:1.13.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:54: Warning: A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.7.1 [GradleDependency]
+    implementation("androidx.appcompat:appcompat:1.7.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:55: Warning: A newer version of com.google.android.material:material than 1.12.0 is available: 1.13.0 [GradleDependency]
+    implementation("com.google.android.material:material:1.12.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:56: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:59: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.8.4 is available: 2.9.4 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:60: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.4 is available: 2.9.4 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.4")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:63: Warning: A newer version of com.google.android.gms:play-services-maps than 18.2.0 is available: 19.2.0 [GradleDependency]
+    implementation("com.google.android.gms:play-services-maps:18.2.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/build.gradle:65: Warning: A newer version of com.google.android.libraries.places:places than 4.0.0 is available: 5.0.0 [GradleDependency]
+    implementation("com.google.android.libraries.places:places:4.0.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/values/colors.xml:3: Warning: The resource R.color.purple_700 appears to be unused [UnusedResources]
+    <color name="purple_700">#3700B3</color>
+           ~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/values/colors.xml:4: Warning: The resource R.color.teal_200 appears to be unused [UnusedResources]
+    <color name="teal_200">#03DAC5</color>
+           ~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/values/strings.xml:2: Warning: The resource R.string.app_name appears to be unused [UnusedResources]
+    <string name="app_name">GORA SWYFT</string>
+            ~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml:2: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml:2: Warning: The application adaptive roundIcon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   If android:roundIcon and android:icon are both in your manifest, you must
+   either remove the reference to android:roundIcon if it is not needed; or,
+   supply the monochrome icon in the drawable defined by the android:roundIcon
+   and android:icon attribute.
+
+   For example, if android:roundIcon and android:icon are both in the
+   manifest, a launcher might choose to use android:roundIcon over
+   android:icon to display the adaptive app icon. Therefore, your themed
+   application iconwill not show if your monochrome attribute is not also
+   specified in android:roundIcon.
+
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:113: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.bottomSheet.pickupText.text = "Pickup: ${p?.summary() ?: "(unset) long-press map or use current)"}"
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:113: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.bottomSheet.pickupText.text = "Pickup: ${p?.summary() ?: "(unset) long-press map or use current)"}"
+                                                   ~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:117: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.bottomSheet.destinationText.text = "Destination: ${d?.label ?: "(unset)"}"
+                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:117: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.bottomSheet.destinationText.text = "Destination: ${d?.label ?: "(unset)"}"
+                                                        ~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:122: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.bottomSheet.etaFareText.text = "ETA: ${q.etaMinutes} min • Fare: ₱${"%.2f".format(q.estimatedFare)}"
+                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:122: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.bottomSheet.etaFareText.text = "ETA: ${q.etaMinutes} min • Fare: ₱${"%.2f".format(q.estimatedFare)}"
+                                                        ~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:122: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.bottomSheet.etaFareText.text = "ETA: ${q.etaMinutes} min • Fare: ₱${"%.2f".format(q.estimatedFare)}"
+                                                                            ~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:122: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.bottomSheet.etaFareText.text = "ETA: ${q.etaMinutes} min • Fare: ₱${"%.2f".format(q.estimatedFare)}"
+                                                                                             ~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/java/com/gora/swyft/passenger/MainActivity.kt:125: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.bottomSheet.etaFareText.text = "ETA / Fare: —"
+                                                        ~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/activity_main.xml:14: Warning: Hardcoded string "GORA/SWYFT Passenger", should use @string resource [HardcodedText]
+        android:title="GORA/SWYFT Passenger"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/include_bottom_sheet.xml:11: Warning: Hardcoded string "Pickup: (long-press map or use current location)", should use @string resource [HardcodedText]
+        android:text="Pickup: (long-press map or use current location)"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/include_bottom_sheet.xml:18: Warning: Hardcoded string "Destination: (search above)", should use @string resource [HardcodedText]
+        android:text="Destination: (search above)"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/include_bottom_sheet.xml:25: Warning: Hardcoded string "ETA / Fare: —", should use @string resource [HardcodedText]
+        android:text="ETA / Fare: —"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/include_bottom_sheet.xml:32: Warning: Hardcoded string "Get Fare Quote", should use @string resource [HardcodedText]
+        android:text="Get Fare Quote"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/include_bottom_sheet.xml:39: Warning: Hardcoded string "Request Ride", should use @string resource [HardcodedText]
+        android:text="Request Ride"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/res/layout/include_bottom_sheet.xml:47: Warning: Hardcoded string "Cancel Ride", should use @string resource [HardcodedText]
+        android:text="Cancel Ride"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 31 warnings

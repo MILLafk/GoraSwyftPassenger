@@ -1,0 +1,808 @@
+-- Merging decision tree log ---
+meta-data#com.google.android.geo.API_KEY
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:16:9-18:46
+	android:value
+		INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:18:13-44
+	android:name
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:17:13-58
+manifest
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:1:1-30:12
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:1:1-30:12
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:1:1-30:12
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:1:1-30:12
+MERGED from [androidx.databinding:viewbinding:8.5.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/7c6ec85487abf6ac4a3f89b6d90f63ff/transformed/viewbinding-8.5.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0efd081130828388a5b91331c6750036/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0633dfdaf5209e003d5f799ac2bccb16/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73cc333d57e22628a623dee80f3ac5f7/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4aa718b0135e2ff778f026966ad39bb3/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/6632d94ec4e1dbf8d9840cd08e48c96a/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:17:1-44:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d9a749a6f81603b23adbfb77012c0238/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9dcbdfcec640f749f6e211d3ecda3d4d/transformed/play-services-location-21.3.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/421d8c28abe117293aec0b2f030d6325/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/2110899341e4cc8a2bf196c0015dc249/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80f89483d5c671266ccf90fc49ba4d4f/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d4a4abf21bb363472550a98220c55049/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f50bb7207c7346e2cf244071cf1627f6/transformed/play-services-fido-20.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9b63a740ce2b8ad19d20a27c85a814dc/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/65d4cfbdd44482fb7f8b7fb8e456d168/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-core:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f8bc28b59ad73757c74f96cbd9c9994c/transformed/firebase-core-21.1.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-analytics:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e6a62ff1e7c2b49fd566ce4a22c023e0/transformed/firebase-analytics-21.1.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:17:1-37:12
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/343822ca176f193675b3a5d1062eb640/transformed/integrity-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0a4d1240e3f780231ab3e9f7d2e3b3c7/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/afcf0f43d15bfc4861a0ef06b25a7706/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:17:1-46:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/644bf15ee9cb8d39043d46be9164ef5e/transformed/play-services-measurement-sdk-21.1.1/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d76d3dc4ddda1f2086c69382603d6a45/transformed/play-services-stats-17.0.2/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/239f88244ceaa2cc3ca46b9433761a08/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/da6ab76080c910b2f79a4c56bb566fca/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/b19bdff81d2baf5b17b4a56e3eda337c/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/be0b442d0706344ce96215dcd5a0842a/transformed/lifecycle-livedata-core-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d710b6bff154756e5160c052f010cba6/transformed/lifecycle-livedata-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d6a713b5b447df93cd6f637c18b84c59/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/bf5063fb7e111cb8d3037f0d7ac1709a/transformed/lifecycle-viewmodel-2.8.4/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f6caaa3e3c7f5f288fe9ffdd04ab301e/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/870a2ee2a075633609f56607f7c07757/transformed/lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/578523240c7d158e0aac398712921965/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/2c40e6b64417f819aa81a82563d91a71/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0a18280e6a7f64892840c3dcb01d1f5d/transformed/lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/87d6553378e4878419dd8ec4145cd2bf/transformed/firebase-installations-interop-17.0.1/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e744652615df81acdca21bc1038b7a8e/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80708474f0bb821f6ecbb912bbf281fe/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.android.gms:play-services-measurement-base:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0bfe0768cb3d9beda84ff6cfb0fb2e62/transformed/play-services-measurement-base-21.1.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/41d3baadbadbfc815f1f1bb2eb5fefcf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/166adb86a014864baa48e22059e5278c/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9c286e1d58c2e2a35bf81b9c1b2ae6a1/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c47ff998e595fd742890a52fcad3a5eb/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c8928b1ab1072be662056beb3badfd8f/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/fa58297c6fb36f7095a3d203b2a5ca67/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c3ecca1322de89e36607bcd5d92fae49/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c106b33c6d5024b9cefd0a2fc612d85e/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/71958b437fe6f03a8e01b9f02a414266/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/930c346146487350c0504d153c97fe87/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d73f3647fcb78105d366f1a9969f21f1/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/eb46160d2733d79f551ad420c76d8a38/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d37949e8c1042ba22318042b7d06aefb/transformed/googleid-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/44c52140e04d1460fcf7d486b5898f2e/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/6338c71f0a611d797995ab2cc8beeaae/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/79924210ed6718fa1223e09a2e5ada86/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/a660571f74548a68b5740360a9d15019/transformed/firebase-components-18.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/ae552e249fe93e62477d172aa86683bb/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/50bbd23a2c3f0262d30183289e9213b1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/13fa54e1d556270c42f6cb6f728b4057/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d714a01cd8f96f55bfe42758e69afabf/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f2fd3b7fcc6c9480727058fb969bd292/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/a31880a5884fd9ac0840335bf5beba53/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/653c5edf3c7658e5d53d3915c63b7804/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e88df53957ddfa22caf3f7afba90afce/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.volley:volley:1.2.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/07414b4ccc9dd36357932badd658648b/transformed/volley-1.2.1/AndroidManifest.xml:2:1-7:12
+	package
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:2:5-39
+		INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:4:5-78
+	android:name
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:4:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:5:5-80
+	android:name
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:5:22-78
+application
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:7:5-29:19
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:7:5-29:19
+MERGED from [com.google.android.material:material:1.12.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0efd081130828388a5b91331c6750036/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0efd081130828388a5b91331c6750036/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0633dfdaf5209e003d5f799ac2bccb16/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0633dfdaf5209e003d5f799ac2bccb16/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9dcbdfcec640f749f6e211d3ecda3d4d/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9dcbdfcec640f749f6e211d3ecda3d4d/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:25:5-36:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:25:5-36:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/421d8c28abe117293aec0b2f030d6325/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/421d8c28abe117293aec0b2f030d6325/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f50bb7207c7346e2cf244071cf1627f6/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f50bb7207c7346e2cf244071cf1627f6/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/65d4cfbdd44482fb7f8b7fb8e456d168/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/65d4cfbdd44482fb7f8b7fb8e456d168/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-core:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f8bc28b59ad73757c74f96cbd9c9994c/transformed/firebase-core-21.1.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-core:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f8bc28b59ad73757c74f96cbd9c9994c/transformed/firebase-core-21.1.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e6a62ff1e7c2b49fd566ce4a22c023e0/transformed/firebase-analytics-21.1.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e6a62ff1e7c2b49fd566ce4a22c023e0/transformed/firebase-analytics-21.1.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:14:5-22:19
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:14:5-22:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.play:integrity:1.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/343822ca176f193675b3a5d1062eb640/transformed/integrity-1.2.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/343822ca176f193675b3a5d1062eb640/transformed/integrity-1.2.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/644bf15ee9cb8d39043d46be9164ef5e/transformed/play-services-measurement-sdk-21.1.1/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/644bf15ee9cb8d39043d46be9164ef5e/transformed/play-services-measurement-sdk-21.1.1/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d76d3dc4ddda1f2086c69382603d6a45/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d76d3dc4ddda1f2086c69382603d6a45/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e744652615df81acdca21bc1038b7a8e/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e744652615df81acdca21bc1038b7a8e/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80708474f0bb821f6ecbb912bbf281fe/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80708474f0bb821f6ecbb912bbf281fe/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0bfe0768cb3d9beda84ff6cfb0fb2e62/transformed/play-services-measurement-base-21.1.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0bfe0768cb3d9beda84ff6cfb0fb2e62/transformed/play-services-measurement-base-21.1.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/41d3baadbadbfc815f1f1bb2eb5fefcf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/41d3baadbadbfc815f1f1bb2eb5fefcf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/50bbd23a2c3f0262d30183289e9213b1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/50bbd23a2c3f0262d30183289e9213b1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/13fa54e1d556270c42f6cb6f728b4057/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/13fa54e1d556270c42f6cb6f728b4057/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:9:9-35
+	android:roundIcon
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:10:9-43
+	android:allowBackup
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:13:9-56
+activity#com.gora.swyft.passenger.MainActivity
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:20:9-27:20
+	android:exported
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:22:13-36
+	android:name
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:21:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:24:17-68
+	android:name
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:25:17-76
+	android:name
+		ADDED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml:25:27-74
+uses-sdk
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.5.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/7c6ec85487abf6ac4a3f89b6d90f63ff/transformed/viewbinding-8.5.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/7c6ec85487abf6ac4a3f89b6d90f63ff/transformed/viewbinding-8.5.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0efd081130828388a5b91331c6750036/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0efd081130828388a5b91331c6750036/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0633dfdaf5209e003d5f799ac2bccb16/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0633dfdaf5209e003d5f799ac2bccb16/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73cc333d57e22628a623dee80f3ac5f7/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73cc333d57e22628a623dee80f3ac5f7/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4aa718b0135e2ff778f026966ad39bb3/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4aa718b0135e2ff778f026966ad39bb3/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/6632d94ec4e1dbf8d9840cd08e48c96a/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/6632d94ec4e1dbf8d9840cd08e48c96a/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d9a749a6f81603b23adbfb77012c0238/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d9a749a6f81603b23adbfb77012c0238/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9dcbdfcec640f749f6e211d3ecda3d4d/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9dcbdfcec640f749f6e211d3ecda3d4d/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/421d8c28abe117293aec0b2f030d6325/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/421d8c28abe117293aec0b2f030d6325/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/2110899341e4cc8a2bf196c0015dc249/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/2110899341e4cc8a2bf196c0015dc249/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80f89483d5c671266ccf90fc49ba4d4f/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80f89483d5c671266ccf90fc49ba4d4f/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d4a4abf21bb363472550a98220c55049/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d4a4abf21bb363472550a98220c55049/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f50bb7207c7346e2cf244071cf1627f6/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f50bb7207c7346e2cf244071cf1627f6/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9b63a740ce2b8ad19d20a27c85a814dc/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9b63a740ce2b8ad19d20a27c85a814dc/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/65d4cfbdd44482fb7f8b7fb8e456d168/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/65d4cfbdd44482fb7f8b7fb8e456d168/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-core:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f8bc28b59ad73757c74f96cbd9c9994c/transformed/firebase-core-21.1.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-core:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f8bc28b59ad73757c74f96cbd9c9994c/transformed/firebase-core-21.1.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e6a62ff1e7c2b49fd566ce4a22c023e0/transformed/firebase-analytics-21.1.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e6a62ff1e7c2b49fd566ce4a22c023e0/transformed/firebase-analytics-21.1.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:6:5-8:41
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:6:5-8:41
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/343822ca176f193675b3a5d1062eb640/transformed/integrity-1.2.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/343822ca176f193675b3a5d1062eb640/transformed/integrity-1.2.0/AndroidManifest.xml:4:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0a4d1240e3f780231ab3e9f7d2e3b3c7/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0a4d1240e3f780231ab3e9f7d2e3b3c7/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/afcf0f43d15bfc4861a0ef06b25a7706/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/afcf0f43d15bfc4861a0ef06b25a7706/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/644bf15ee9cb8d39043d46be9164ef5e/transformed/play-services-measurement-sdk-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/644bf15ee9cb8d39043d46be9164ef5e/transformed/play-services-measurement-sdk-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d76d3dc4ddda1f2086c69382603d6a45/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d76d3dc4ddda1f2086c69382603d6a45/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/239f88244ceaa2cc3ca46b9433761a08/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/239f88244ceaa2cc3ca46b9433761a08/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/da6ab76080c910b2f79a4c56bb566fca/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/da6ab76080c910b2f79a4c56bb566fca/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/b19bdff81d2baf5b17b4a56e3eda337c/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/b19bdff81d2baf5b17b4a56e3eda337c/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/be0b442d0706344ce96215dcd5a0842a/transformed/lifecycle-livedata-core-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/be0b442d0706344ce96215dcd5a0842a/transformed/lifecycle-livedata-core-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d710b6bff154756e5160c052f010cba6/transformed/lifecycle-livedata-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d710b6bff154756e5160c052f010cba6/transformed/lifecycle-livedata-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d6a713b5b447df93cd6f637c18b84c59/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d6a713b5b447df93cd6f637c18b84c59/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/bf5063fb7e111cb8d3037f0d7ac1709a/transformed/lifecycle-viewmodel-2.8.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/bf5063fb7e111cb8d3037f0d7ac1709a/transformed/lifecycle-viewmodel-2.8.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f6caaa3e3c7f5f288fe9ffdd04ab301e/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f6caaa3e3c7f5f288fe9ffdd04ab301e/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/870a2ee2a075633609f56607f7c07757/transformed/lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/870a2ee2a075633609f56607f7c07757/transformed/lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/578523240c7d158e0aac398712921965/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/578523240c7d158e0aac398712921965/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/2c40e6b64417f819aa81a82563d91a71/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/2c40e6b64417f819aa81a82563d91a71/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0a18280e6a7f64892840c3dcb01d1f5d/transformed/lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0a18280e6a7f64892840c3dcb01d1f5d/transformed/lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/87d6553378e4878419dd8ec4145cd2bf/transformed/firebase-installations-interop-17.0.1/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-installations-interop:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/87d6553378e4878419dd8ec4145cd2bf/transformed/firebase-installations-interop-17.0.1/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e744652615df81acdca21bc1038b7a8e/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e744652615df81acdca21bc1038b7a8e/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80708474f0bb821f6ecbb912bbf281fe/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80708474f0bb821f6ecbb912bbf281fe/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0bfe0768cb3d9beda84ff6cfb0fb2e62/transformed/play-services-measurement-base-21.1.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/0bfe0768cb3d9beda84ff6cfb0fb2e62/transformed/play-services-measurement-base-21.1.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/41d3baadbadbfc815f1f1bb2eb5fefcf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/41d3baadbadbfc815f1f1bb2eb5fefcf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/166adb86a014864baa48e22059e5278c/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/166adb86a014864baa48e22059e5278c/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9c286e1d58c2e2a35bf81b9c1b2ae6a1/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9c286e1d58c2e2a35bf81b9c1b2ae6a1/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c47ff998e595fd742890a52fcad3a5eb/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c47ff998e595fd742890a52fcad3a5eb/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c8928b1ab1072be662056beb3badfd8f/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c8928b1ab1072be662056beb3badfd8f/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/fa58297c6fb36f7095a3d203b2a5ca67/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/fa58297c6fb36f7095a3d203b2a5ca67/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c3ecca1322de89e36607bcd5d92fae49/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c3ecca1322de89e36607bcd5d92fae49/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c106b33c6d5024b9cefd0a2fc612d85e/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c106b33c6d5024b9cefd0a2fc612d85e/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/71958b437fe6f03a8e01b9f02a414266/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/71958b437fe6f03a8e01b9f02a414266/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/930c346146487350c0504d153c97fe87/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/930c346146487350c0504d153c97fe87/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d73f3647fcb78105d366f1a9969f21f1/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d73f3647fcb78105d366f1a9969f21f1/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/eb46160d2733d79f551ad420c76d8a38/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/eb46160d2733d79f551ad420c76d8a38/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d37949e8c1042ba22318042b7d06aefb/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d37949e8c1042ba22318042b7d06aefb/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/44c52140e04d1460fcf7d486b5898f2e/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/44c52140e04d1460fcf7d486b5898f2e/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/6338c71f0a611d797995ab2cc8beeaae/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/6338c71f0a611d797995ab2cc8beeaae/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/79924210ed6718fa1223e09a2e5ada86/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/79924210ed6718fa1223e09a2e5ada86/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/a660571f74548a68b5740360a9d15019/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/a660571f74548a68b5740360a9d15019/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/ae552e249fe93e62477d172aa86683bb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/ae552e249fe93e62477d172aa86683bb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/50bbd23a2c3f0262d30183289e9213b1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/50bbd23a2c3f0262d30183289e9213b1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/13fa54e1d556270c42f6cb6f728b4057/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/13fa54e1d556270c42f6cb6f728b4057/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d714a01cd8f96f55bfe42758e69afabf/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d714a01cd8f96f55bfe42758e69afabf/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f2fd3b7fcc6c9480727058fb969bd292/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f2fd3b7fcc6c9480727058fb969bd292/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/a31880a5884fd9ac0840335bf5beba53/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/a31880a5884fd9ac0840335bf5beba53/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/653c5edf3c7658e5d53d3915c63b7804/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/653c5edf3c7658e5d53d3915c63b7804/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e88df53957ddfa22caf3f7afba90afce/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e88df53957ddfa22caf3f7afba90afce/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.volley:volley:1.2.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/07414b4ccc9dd36357932badd658648b/transformed/volley-1.2.1/AndroidManifest.xml:5:5-43
+MERGED from [com.android.volley:volley:1.2.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/07414b4ccc9dd36357932badd658648b/transformed/volley-1.2.1/AndroidManifest.xml:5:5-43
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/icebox-hpc/AndroidStudioProjects/GoraSwyftPassenger/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/13fa54e1d556270c42f6cb6f728b4057/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/13fa54e1d556270c42f6cb6f728b4057/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e1c975ca94a74aecf0a1fcd15e82e47a/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:23:22-76
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:22:5-67
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:24:22-64
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:28:9-32
+queries
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:30:5-34:15
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:33:9-64
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:33:18-61
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:39:9-41:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/67e404481a0a08af25831997560a86e3/transformed/play-services-maps-18.2.0/AndroidManifest.xml:40:13-50
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:15:9-21:19
+MERGED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:15:9-21:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:10:13-84
+meta-data#com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar
+ADDED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80d738463986f1ef5c74d670578f1a71/transformed/firebase-database-ktx-21.0.0/AndroidManifest.xml:13:17-127
+meta-data#com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar
+ADDED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:29:13-31:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:31:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:30:17-120
+meta-data#com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar
+ADDED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:32:13-34:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:34:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/4024bc3a23bee94d1414b65a8efd7f1c/transformed/firebase-database-21.0.0/AndroidManifest.xml:33:17-109
+meta-data#com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar
+ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/1f1cfd100ce0d2b152265eb910b22482/transformed/firebase-auth-ktx-23.0.0/AndroidManifest.xml:12:17-119
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:53:13-63:29
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/866ecb4e4e020041a71324a2972bc37e/transformed/firebase-auth-23.0.0/AndroidManifest.xml:70:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d5bb8e44369d87ff970866ec721df9f8/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/f80d2db76b2d7a6b845fa15152343e61/transformed/play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/73d088e416846e2a7ccaa6cda91a7fff/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/e7a002fbcc244f52de49267e9e011097/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:24:22-65
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80708474f0bb821f6ecbb912bbf281fe/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/80708474f0bb821f6ecbb912bbf281fe/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/aa06c285e65a2407bf4b6725e649d328/transformed/play-services-measurement-sdk-api-21.1.1/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:25:22-76
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:31:13-33:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:33:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/c028932ac884a50b6427b500bf08d20b/transformed/play-services-measurement-api-21.1.1/AndroidManifest.xml:32:17-139
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:17.0.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/d295fe55826932692606165ac04eaf92/transformed/firebase-installations-17.0.1/AndroidManifest.xml:19:17-127
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/12d24824f4585e1b4655f51f3e883b0d/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/436aba4a2d06bcec5f070b1250198f01/transformed/recaptcha-18.4.0/AndroidManifest.xml:9:22-95
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/417eb2021e0429e5be759e284e5d1770/transformed/play-services-measurement-impl-21.1.1/AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:30:13-85
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:35:9-38:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:36:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:39:9-43:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:42:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:43:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.1.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9db2eb032b3fc95c8531109a558c71e5/transformed/play-services-measurement-21.1.1/AndroidManifest.xml:40:13-87
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/292f332137bdec489c0b2a0746180d78/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/95541cb9ae6ea8f9d12801c715eb48f9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.gora.swyft.passenger.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.gora.swyft.passenger.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/9147935a548882d0a8b0c90124207341/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/icebox-hpc/.gradle/caches/9.0-milestone-1/transforms/86a25a0c309c702e16b50091d5465a39/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

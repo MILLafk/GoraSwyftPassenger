@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/layout_item_place_result.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/layout/item_place_result.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/layout_include_bottom_sheet.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/layout/include_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/layout_activity_main.xml.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-release-43:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.gora.swyft.passenger.app-main-44:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    }
+]

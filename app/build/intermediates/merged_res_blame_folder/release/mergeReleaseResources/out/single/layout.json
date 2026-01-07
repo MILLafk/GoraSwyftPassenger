@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.gora.swyft.passenger.app-mergeReleaseResources-42:/layout/item_place_result.xml",
+        "source": "com.gora.swyft.passenger.app-main-44:/layout/item_place_result.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-mergeReleaseResources-42:/layout/include_bottom_sheet.xml",
+        "source": "com.gora.swyft.passenger.app-main-44:/layout/include_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.gora.swyft.passenger.app-mergeReleaseResources-42:/layout/activity_main.xml",
+        "source": "com.gora.swyft.passenger.app-main-44:/layout/activity_main.xml"
+    }
+]

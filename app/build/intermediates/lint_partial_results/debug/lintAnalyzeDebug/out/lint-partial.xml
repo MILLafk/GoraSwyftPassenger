@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.2" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.gora.swyft.passenger.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.app_name"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="2"
+            column="13"
+            startOffset="24"
+            endLine="2"
+            endColumn="28"
+            endOffset="39"/>
+        <location id="R.color.purple_700"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="3"
+            column="12"
+            startOffset="68"
+            endLine="3"
+            endColumn="29"
+            endOffset="85"/>
+        <entry
+            name="model"
+            string="attr[colorPrimary(R)],color[purple_500(U),purple_700(D),teal_200(D)],drawable[ic_launcher_background(U),ic_launcher_foreground(U),ic_launcher_foreground_1(R)],id[root(U),toolbar(U),searchContainer(D),places_autocomplete_container(U),map(U),bottomSheetCard(D),bottomSheet(U),pickupText(U),destinationText(U),etaFareText(U),btnQuote(U),btnRequestRide(U),btnCancelRide(U)],layout[activity_main(U),include_bottom_sheet(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(D)],style[Theme_GoraSwyftPassenger(U),Theme_Material3_Light_NoActionBar(R)];5^6,14^0^15,16^4^5,17^4^5,19^1a^1;;;"/>
+        <location id="R.color.teal_200"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="4"
+            column="12"
+            startOffset="113"
+            endLine="4"
+            endColumn="27"
+            endOffset="128"/>
+    </map>
+
+</incidents>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6750A4</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <string name="app_name">GORA SWYFT</string>
+    <string name="gcm_defaultSenderId" translatable="false">365031503353</string>
+    <string name="google_api_key" translatable="false">AIzaSyAdjvgvvQKf-vsR9tbqAKqkA3ojEmNzqb0</string>
+    <string name="google_app_id" translatable="false">1:365031503353:android:c8bf704f7e7cf172cdf928</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAdjvgvvQKf-vsR9tbqAKqkA3ojEmNzqb0</string>
+    <string name="google_storage_bucket" translatable="false">goraswyft-a52f7.firebasestorage.app</string>
+    <string name="project_id" translatable="false">goraswyft-a52f7</string>
+    <style name="Theme.GoraSwyftPassenger" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+    </style>
+</resources>
